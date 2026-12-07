@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F6F6F6" android:padding="16dp">
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+<TextView android:text="DK Home Automation" android:textSize="26sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:text="3 ESP8266 - Same WiFi - 6 Relays" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:id="@+id/tvEsp1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp"/>
+<TextView android:id="@+id/tvEsp2" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:id="@+id/tvEsp3" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp">
+<Button android:id="@+id/btnAllOn" android:text="ALL ON" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content"/>
+<Button android:id="@+id/btnAllOff" android:text="ALL OFF" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content"/>
+</LinearLayout>
+<TextView android:id="@+id/lbl1" android:text="ESP1 - Light 1" android:layout_marginTop="16dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<Button android:id="@+id/btn1" android:text="OFF" android:layout_width="match_parent" android:layout_height="56dp"/>
+<TextView android:id="@+id/lbl2" android:text="ESP1 - Fan 1" android:layout_marginTop="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<Button android:id="@+id/btn2" android:text="OFF" android:layout_width="match_parent" android:layout_height="56dp"/>
+<TextView android:id="@+id/lbl3" android:text="ESP2 - Light 2" android:layout_marginTop="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<Button android:id="@+id/btn3" android:text="OFF" android:layout_width="match_parent" android:layout_height="56dp"/>
+<TextView android:id="@+id/lbl4" android:text="ESP2 - Fan 2" android:layout_marginTop="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<Button android:id="@+id/btn4" android:text="OFF" android:layout_width="match_parent" android:layout_height="56dp"/>
+<TextView android:id="@+id/lbl5" android:text="ESP3 - Light 3" android:layout_marginTop="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<Button android:id="@+id/btn5" android:text="OFF" android:layout_width="match_parent" android:layout_height="56dp"/>
+<TextView android:id="@+id/lbl6" android:text="ESP3 - Fan 3" android:layout_marginTop="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<Button android:id="@+id/btn6" android:text="OFF" android:layout_width="match_parent" android:layout_height="56dp"/>
+<TextView android:text="Voice Control" android:textStyle="bold" android:textSize="18sp" android:layout_marginTop="20dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:id="@+id/tvHeard" android:text="Heard: -" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<Button android:id="@+id/btnVoice" android:text="TAP AND SPEAK" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="8dp"/>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+<Button android:id="@+id/btnBaghaOn" android:text="BAGHA ON" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content"/>
+<Button android:id="@+id/btnBaghaOff" android:text="BAGHA OFF" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content"/>
+</LinearLayout>
+<TextView android:text="Say: Relay 1 on, Light 2 off, Fan 3 on, Bagha on, Bagha off" android:layout_marginTop="6dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:text="ESP IPs (same WiFi)" android:textStyle="bold" android:textSize="18sp" android:layout_marginTop="20dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<EditText android:id="@+id/etIp1" android:hint="ESP1 IP e.g. 192.168.1.101" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<EditText android:id="@+id/etIp2" android:hint="ESP2 IP e.g. 192.168.1.102" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<EditText android:id="@+id/etIp3" android:hint="ESP3 IP e.g. 192.168.1.103" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+<Button android:id="@+id/btnSaveIp" android:text="SAVE IPs" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout></ScrollView>

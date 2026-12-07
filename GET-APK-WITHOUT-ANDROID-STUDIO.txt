@@ -1,0 +1,34 @@
+HOW TO GET APK WITHOUT ANDROID STUDIO - GitHub Actions (free, no admin needed)
+
+You need: a phone or PC browser + a free GitHub account. No install.
+
+STEPS:
+1. Go to github.com and sign in (create free account if needed).
+2. Click + (top right) > New repository. Name: dk-home-automation. Public. Click Create.
+3. On the new repo page, click "uploading an existing file".
+4. Upload ALL files from the DKHomeAutomation project folder (including github-workflow/build-apk.yml - after uploading, in GitHub create folder .github/workflows and move build-apk.yml there, OR rename github-workflow to .github/workflows in the upload).
+   - Easiest: on your PC, drag the whole unzipped folder contents into the GitHub upload page.
+   - Make sure gradlew file is included (see below).
+5. Click Commit changes.
+6. Click Actions tab at top. Click "Build APK" workflow > Run workflow > Run workflow.
+   - Wait 2-4 minutes. It will turn green.
+7. Click the finished run > scroll to Artifacts > Download "DK-Home-Automation-APK".
+8. Unzip it on your phone. You get app-debug.apk.
+9. On phone: tap app-debug.apk > Allow install from unknown sources > Install.
+10. Open DK Home Automation, set 3 ESP IPs, test Relay 1.
+
+NOTE ON gradlew:
+This project needs a gradlew wrapper file for GitHub to build.
+If GitHub says "gradlew not found", do this once:
+- In GitHub repo, click Add file > Create new file, name it: gradlew
+- Paste the contents from: https://raw.githubusercontent.com/gradle/gradle/master/gradlew
+- Also create gradle/wrapper/gradle-wrapper.properties with:
+  distributionBase=GRADLE_USER_HOME
+  distributionPath=wrapper/dists
+  distributionUrl=https\://services.gradle.org/distributions/gradle-8.7-all.zip
+  zipStoreBase=GRADLE_USER_HOME
+  zipStorePath=wrapper/dists
+
+ALTERNATIVE IF GITHUB IS TOO MUCH:
+Use the web app version - no install at all. Open on phone on same WiFi as ESPs.
+It has the same 6 buttons, voice, Bagha on/off.
